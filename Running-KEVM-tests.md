@@ -1,6 +1,3 @@
-
-# Running KEVM tests
-
 ### Prerequisites
 
 - You need to be able to build the K framework as detailed [here](https://github.com/kframework/k/blob/master/README.md#prerequisites).
